@@ -1,1 +1,16 @@
-{"name":"Eink Typer EE05","version":"1.7","new_install_prompt_erase":false,"builds":[{"chipFamily":"ESP32-S3","parts":[{"path":"ee05-v1.7.bin","offset":65536}]}]}
+{
+  "name": "E-Ink Typer EE05",
+  "version": "1.7",
+  "new_install_prompt_erase": false,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "ee05-v1.7-full.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}
